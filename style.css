@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        
+        :root {
+            --primary: #3b82f6;
+            --secondary: #60a5fa;
+            --dark: #1e293b;
+            --light: #f8fafc;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+            min-height: 100vh;
+        }
+        
+        .weather-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(10px);
+            border-radius: 16px;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .weather-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+        
+        .forecast-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(5px);
+            transition: all 0.2s ease;
+        }
+        
+        .forecast-card:hover {
+            background: rgba(255, 255, 255, 0.85);
+            transform: scale(1.03);
+        }
+        
+        .weather-icon {
+            filter: drop-shadow(2px 4px 6px rgba(0, 0, 0, 0.2));
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .unit-toggle {
+            background-color: rgba(255, 255, 255, 0.7);
+        }
+        
+        .search-input {
+            background: rgba(255, 255, 255, 0.7);
+        }
+        
+        @media (max-width: 768px) {
+            .forecast-container {
+                overflow-x: auto;
+                flex-wrap: nowrap;
+            }
+            
+            .forecast-card {
+                min-width: 120px;
+            }
+        }
